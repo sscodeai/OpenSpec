@@ -23,6 +23,9 @@
 
 </details>
 <p></p>
+
+> 日本語の概要は [README.ja.md](README.ja.md) を参照してください。
+
 Our philosophy:
 
 ```text
