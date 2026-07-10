@@ -20,6 +20,7 @@ export const sections = [
     label: 'Start here',
     pages: [
       { source: 'README.md', slug: 'index', icon: 'Sparkles' },
+      { source: 'README.ja.md', slug: 'ja', icon: 'Languages' },
       { source: 'installation.md', slug: 'installation', icon: 'Download' },
       { source: 'getting-started.md', slug: 'getting-started', icon: 'Rocket' },
       { source: 'how-commands-work.md', slug: 'how-commands-work', icon: 'Terminal' },
